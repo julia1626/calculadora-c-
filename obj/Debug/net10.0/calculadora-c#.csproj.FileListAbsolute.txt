@@ -1,0 +1,14 @@
+C:\Users\Julia\Desktop\calculadora-c#\obj\Debug\net10.0\calculadora-c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Julia\Desktop\calculadora-c#\obj\Debug\net10.0\calculadora-c#.AssemblyInfoInputs.cache
+C:\Users\Julia\Desktop\calculadora-c#\obj\Debug\net10.0\calculadora-c#.AssemblyInfo.cs
+C:\Users\Julia\Desktop\calculadora-c#\obj\Debug\net10.0\calculadora-c#.csproj.CoreCompileInputs.cache
+C:\Users\Julia\Desktop\calculadora-c#\bin\Debug\net10.0\calculadora-c#.exe
+C:\Users\Julia\Desktop\calculadora-c#\bin\Debug\net10.0\calculadora-c#.deps.json
+C:\Users\Julia\Desktop\calculadora-c#\bin\Debug\net10.0\calculadora-c#.runtimeconfig.json
+C:\Users\Julia\Desktop\calculadora-c#\bin\Debug\net10.0\calculadora-c#.dll
+C:\Users\Julia\Desktop\calculadora-c#\bin\Debug\net10.0\calculadora-c#.pdb
+C:\Users\Julia\Desktop\calculadora-c#\obj\Debug\net10.0\calculadora-c#.dll
+C:\Users\Julia\Desktop\calculadora-c#\obj\Debug\net10.0\refint\calculadora-c#.dll
+C:\Users\Julia\Desktop\calculadora-c#\obj\Debug\net10.0\calculadora-c#.pdb
+C:\Users\Julia\Desktop\calculadora-c#\obj\Debug\net10.0\calculadora-c#.genruntimeconfig.cache
+C:\Users\Julia\Desktop\calculadora-c#\obj\Debug\net10.0\ref\calculadora-c#.dll
